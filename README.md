@@ -37,6 +37,8 @@ The [AsicOS Live overview](https://asicos.net/live/) shows an example dashboard.
 
 ## Get help
 
+[Announcements](https://github.com/AsicOS/AsicOS-Documentation/discussions/1) · [Community discussions](https://github.com/AsicOS/AsicOS-Documentation/discussions)
+
 [Read the fleet dashboard](guides/fleet-view.md)
 
 Use [AsicOS Support](https://asicos.net/contact/) for account, device and billing questions. For a security report, follow the [Trust Center](https://asicos.net/trust/) instructions. Never post credentials, API keys, payment references or unredacted logs in public issues.
