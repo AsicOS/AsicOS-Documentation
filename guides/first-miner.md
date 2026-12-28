@@ -21,4 +21,8 @@ Open AsicOS Live. Confirm the gateway belongs to your account, then open the min
 
 To test remote viewing, open AsicOS Live on a second device using another internet connection. Leave the gateway on the site Wi-Fi. You do not need to expose the miner’s local dashboard to the internet.
 
+![Example of three connected miners with temperatures, power and hashrate](https://raw.githubusercontent.com/AsicOS/AsicOS/main/assets/fleet.webp)
+
+[Read the fleet view](fleet-view.md) to understand the columns. Your readings will differ from this example.
+
 **Still empty?** Follow the [connection checklist](troubleshooting.md). Once the first miner reports correctly, review [monitoring costs](billing.md) before adding more devices.
